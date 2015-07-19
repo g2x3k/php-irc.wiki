@@ -1,5 +1,3 @@
-## 1. Introduction and Release Notes
-
 Please visit our new website: http://www.phpbots.org/ for support and user-submitted modules.
 
 PHP-IRC is a totally php based irc bot meant to automate some applications related to irc.  I've personally programmed several modules which I currently use on irc.rizon.net.  This version is my attempt at bringing such a device to the public.  I hope you find it as useful as I do.  I have begun work on a module submission site which will be hosted at http://www.phpbots.org once finished.  I have already recieved modules from serveral enthusiastic people wishing to contribute in some way to the project.  Thank you for your time and effort.
