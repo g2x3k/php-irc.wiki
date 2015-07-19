@@ -8,9 +8,6 @@ a script loaded in memory.  PHP5 loads all of the program and everything it coul
 _if you dont consider yourself that better follow the windows/linux full install guide_
 
     git clone https://github.com/g2x3k/php-irc.git
-
-`cd php-irc`
-
-`nano bot.conf` - _change name and server settings_
-
-`php f bot.php bot.conf`
+    cd php-irc
+    nano bot.conf - _change name and server settings_
+    php f bot.php bot.conf
