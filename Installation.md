@@ -6,6 +6,10 @@ I've been getting a lot of emails and private messages on rizon about how to run
 Another thing that might deter people from using this script is the enourmous memory requirement by php to keep
 a script loaded in memory.  PHP5 loads all of the program and everything it could possibly use into memory.  This can take up quite a bit of space!  I've had a bot use 8 megs of ram on the low end, and up to 15 megs on the high end.  If you don't mind dropping 15 megs of ram for this bot, then continue on.  Otherwise, don't whine to me that its a resource hog.  I believe the advantages far outweigh the disadvantages--how else could I have gotten this far?
 
-## Experts Quick install
-only for expert if you dont consider yourself that better follow the windows/linux full install guide
+## Experts Quick install (linux)
+_if you dont consider yourself that better follow the windows/linux full install guide_
 
+`git clone https://github.com/g2x3k/php-irc.git`
+`cd php-irc`
+nano bot.conf _change name and server settings_
+`php f bot.php bot.conf`
