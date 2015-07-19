@@ -1,5 +1,3 @@
-## Installation 
-
 ### A few things to consider
 I've been getting a lot of emails and private messages on rizon about how to run this bot via a web browser.  However, most webhosts do not compile php with socket support enabled, and for that matter, most web hosts don't have php5 as of yet.  Even so, in order to start the bot, you have to specify a config file on the command line.  Thus, running this bot from a web browser without modification is impossible.  I will not make this possible, so in other words, please stop asking.
 
@@ -9,7 +7,7 @@ a script loaded in memory.  PHP5 loads all of the program and everything it coul
 ## Experts Quick install (linux)
 _if you dont consider yourself that better follow the windows/linux full install guide_
 
-`git clone https://github.com/g2x3k/php-irc.git`
+    git clone https://github.com/g2x3k/php-irc.git
 
 `cd php-irc`
 
