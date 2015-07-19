@@ -13,6 +13,6 @@ _if you dont consider yourself that better follow the windows/linux full install
 
 `cd php-irc`
 
-nano bot.conf _change name and server settings_
+`nano bot.conf` - _change name and server settings_
 
 `php f bot.php bot.conf`
