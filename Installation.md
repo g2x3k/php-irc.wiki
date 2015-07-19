@@ -9,5 +9,5 @@ _if you dont consider yourself that better follow the windows/linux full install
 
     git clone https://github.com/g2x3k/php-irc.git
     cd php-irc
-    nano bot.conf - _change name and server settings_
+    nano bot.conf 
     php f bot.php bot.conf
